@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Default Application Associations Configuration for Foxit PDF Editor
+
+    Deploy via:
+    - Group Policy: Computer Configuration > Administrative Templates >
+                    Windows Components > File Explorer >
+                    "Set a default associations configuration file"
+    - Intune: Devices > Configuration Profiles > Settings Catalog >
+              "Default Associations Configuration File"
+
+    IMPORTANT: Place this XML file on a network share accessible by all
+    domain computers (e.g., \\domain.com\NETLOGON\DefaultApps\)
+
+    Version: 1.0.0
+    Author: Layer27 Consulting
+    Date: 2025-12-31
+
+    NOTE: The ProgId values below are for Foxit PDF Editor 2024/2025.
+    If associations don't apply, run the Export-FoxitAssociations.ps1
+    script on a reference machine to get the exact ProgId for your version.
+-->
+<DefaultAssociations>
+    <!-- PDF Documents - Primary file type -->
+    <Association Identifier=".pdf" ProgId="FoxitPDFEditor.Document" ApplicationName="Foxit PDF Editor" />
+
+    <!-- Forms Data Format -->
+    <Association Identifier=".fdf" ProgId="FoxitPDFEditor.FDFDoc" ApplicationName="Foxit PDF Editor" />
+
+    <!-- XML Forms Data Format -->
+    <Association Identifier=".xfdf" ProgId="FoxitPDFEditor.XFDFDoc" ApplicationName="Foxit PDF Editor" />
+
+    <!-- XML Data Package -->
+    <Association Identifier=".xdp" ProgId="FoxitPDFEditor.XDPDoc" ApplicationName="Foxit PDF Editor" />
+
+    <!-- PDF Portfolio (if applicable) -->
+    <Association Identifier=".ppdf" ProgId="FoxitPDFEditor.Document" ApplicationName="Foxit PDF Editor" />
+</DefaultAssociations>
